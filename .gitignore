@@ -1,0 +1,8 @@
+# Environment / credentials
+.env
+
+# Temporary configuration backup history
+.history/
+
+# Logs (runtime generated, gitignored)
+logs/
