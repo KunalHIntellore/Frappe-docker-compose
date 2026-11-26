@@ -1,6 +1,6 @@
 x-erpnext-image: &erpnext_image
   image: frappe/erpnext:${ERPNEXT_VERSION}
-  pull_policy: always
+  pull_policy: missing
 
 x-backend-defaults: &backend_defaults
   <<: *erpnext_image

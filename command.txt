@@ -1,0 +1,9 @@
+docker compose exec backend bench new-site erp.example.com \
+  --db-root-username root \
+  --db-root-password 5Q08VmLQQOmz4sxPyOEqNNbRXaiTxAX
+
+docker compose exec backend \
+  bench --site erp.example.com install-app erpnext
+
+docker compose exec backend \
+  bench get-app hrms --branch version-15
