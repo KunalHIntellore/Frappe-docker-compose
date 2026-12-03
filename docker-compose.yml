@@ -28,6 +28,12 @@ services:
         bench set-config -g redis_socketio "redis://$$REDIS_QUEUE";
         bench set-config -gp socketio_port $$SOCKETIO_PORT;
     environment:
+      HTTP_PROXY: "http://sappaccess.ril.com:8080"
+      HTTPS_PROXY: "http://sappaccess.ril.com:8080"
+      http_proxy: "http://sappaccess.ril.com:8080"
+      https_proxy: "http://sappaccess.ril.com:8080"
+      NO_PROXY: "localhost,127.0.0.1,.ril.com"
+      no_proxy: "localhost,127.0.0.1,.ril.com"
       DB_HOST: db
       DB_PORT: "3306"
       REDIS_CACHE: redis-cache:6379
